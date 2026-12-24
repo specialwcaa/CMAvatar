@@ -1,0 +1,15 @@
+# Install CUDA PyTorch and torchvision first. See README.md for the native extensions.
+numpy==1.26.4
+scipy==1.15.2
+pillow==11.1.0
+scikit-image==0.22.0
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.18
+protobuf==4.25.6
+jax==0.4.35
+jaxlib==0.4.35
+timm==0.6.7
+roma==1.5.0
+tqdm==4.67.1
+ninja==1.11.1.4
+chumpy==0.70
